@@ -1,0 +1,30 @@
+# ====================================================
+#            VanillaAuctionHouse Configuration
+# ====================================================
+
+# Database settings
+# Supported types: 'sqlite' or 'mysql'
+# SQLite is used by default and requires no setup.
+database:
+  type: sqlite
+  
+  # MySQL settings (only used if type is 'mysql')
+  host: localhost
+  port: 3306
+  name: minecraft
+  username: root
+  password: ""
+
+auction:
+  # Maximum listings a player can have active at once
+  max-listings-per-player: 10
+  
+  # Title of the main Auction House GUI
+  gui-title: "&8&lVanilla Auction House"
+  
+  # Number of listings to show per page (max 45)
+  items-per-page: 45
+
+# Message settings
+messages:
+  prefix: "&6[VAH] &r"

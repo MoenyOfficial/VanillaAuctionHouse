@@ -1,0 +1,13 @@
+name: VanillaAuctionHouse
+version: 1.0.0
+main: me.xraid.vanillaauctionhouse.VanillaAuctionHouse
+api-version: '1.21'
+
+commands:
+  ah:
+    description: Vanilla Auction House
+    usage: /ah
+
+permissions:
+  vah.admin:
+    default: op
